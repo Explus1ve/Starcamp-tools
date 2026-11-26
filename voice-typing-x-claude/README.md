@@ -33,7 +33,7 @@ The model is the piece too big to travel in a folder. You fetch it once with a s
 ## Good to know before you start
 
 - **It types what you say.** It is dictation, so your words go in as text.
-- **It runs on Windows.**
+- **It runs on Windows.** On a Mac it needs three small code changes and three permissions first: `MAC.md`.
 - **It is fastest on an Nvidia graphics card.** On any other PC it runs on the processor, which works and takes longer per sentence.
 - **It listens to one microphone**: whichever is your Windows default.
 
@@ -46,6 +46,7 @@ The model is the piece too big to travel in a folder. You fetch it once with a s
 | `SETUP-VOICETYPE.md` | Getting it running from nothing: uv (the free tool that installs Python and the libraries for you), the model download, the first run, a desktop shortcut. |
 | `THE-MODEL.md` | **The model.** Downloading it, where it lands, computers with no internet, keeping it off C:. |
 | `USING-IT.md` | Daily use: the hotkey, teaching it words, reading the log, the ring, tuning, fixes. |
+| `MAC.md` | What changes on a Mac: the key, the paste, the ring, three permissions. Untested on a Mac so far. |
 | `vocab/` | Three starter word lists to copy and grow. See `vocab/README.md`. |
 
 ## Quick start

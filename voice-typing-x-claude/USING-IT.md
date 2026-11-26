@@ -108,7 +108,7 @@ Set as environment variables, or edited at the top of the project's files:
 - **Under ~0.35 s is ignored** as a stray keypress.
 - **One microphone** — the Windows default. Change it in Windows sound
   settings, not in the tool.
-- **Windows only.**
+- **Built for Windows.** A Mac needs three small changes first: `MAC.md`.
 
 ## What goes wrong
 
